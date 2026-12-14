@@ -20,7 +20,7 @@
 - 🏥 Built automated pipelines ingesting **EHR data for 12,000+ patients**, with field-level encryption for protected health information
 - 🎓 **MS Computer Science (Machine Learning)** at **Georgia Tech** · **BS Biochemistry**, Kennesaw State University
 - 🔬 Former undergraduate researcher in prebiotic chemistry (phosphorus NMR spectroscopy)
-- 🎯 **Heading toward:** machine learning for healthcare and biotech
+- 🎯 **Heading toward:** machine learning
 - 📍 Atlanta, GA · Available full-time early 2027
 
 ---
@@ -65,7 +65,7 @@
 
 - 📚 Taking **Machine Learning (CS 7641)** at Georgia Tech in Spring 2027
 - 🔍 Exploring ML on clinical and biological data
-- 🤝 Open to conversations about **ML engineering in healthcare and biotech**, so feel free to reach out
+- 🤝 Open to conversations about **ML engineering**, so feel free to reach out
 
 <div align="center">
 
