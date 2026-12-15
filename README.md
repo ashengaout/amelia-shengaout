@@ -2,9 +2,9 @@
 
 # Hi, I'm Amelia 👋
 
-### Software Engineer · Healthcare Data Systems · Machine Learning
+### Software Engineer · Backend & Data Systems · Machine Learning
 
-*Biochemist turned software engineer, building HIPAA-compliant health data platforms and working toward ML.*
+*I build secure, production backend and data systems, and I'm working toward ML engineering.*
 
 <a href="https://www.linkedin.com/in/ameliashengaout/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:ameliaashengaout@gmail.com"><img src="https://img.shields.io/badge/Email-1f3864?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -14,14 +14,13 @@
 
 ---
 
-## 🧬 About Me
+## 💼 About Me
 
-- 💼 **Software Developer at 1st Care Management**, leading development of **Velloris**, a HIPAA-compliant care-coordination platform on Azure
-- 🏥 Built automated pipelines ingesting **EHR data for 12,000+ patients**, with field-level encryption for protected health information
+- 🛠️ **Software Developer at 1st Care Management**, leading development of **Velloris**, a HIPAA-compliant platform built end-to-end on Azure
+- 🔄 Built automated **data pipelines for 12,000+ patient records**, with field-level encryption and CI/CD through GitHub Actions and Azure DevOps
+- ☕ Previously built **Spring Boot APIs and backend services** for an insurance pricing product at InsuraPro
 - 🎓 **MS Computer Science (Machine Learning)** at **Georgia Tech** · **BS Biochemistry**, Kennesaw State University
-- 🔬 Former undergraduate researcher in prebiotic chemistry (phosphorus NMR spectroscopy)
-- 🎯 **Heading toward:** machine learning
-- 📍 Atlanta, GA · Available full-time early 2027
+- 📍 Atlanta, GA
 
 ---
 
@@ -63,9 +62,9 @@
 
 ## 🌱 Currently
 
+- 🛍️ Building a **product recommendation system** on 28M+ H&M transactions (data pipeline and EDA done; baselines and CLIP image embeddings next)
 - 📚 Taking **Machine Learning (CS 7641)** at Georgia Tech in Spring 2027
-- 🔍 Exploring ML on clinical and biological data
-- 🤝 Open to conversations about **ML engineering**, so feel free to reach out
+- 🤝 Open to conversations about **backend engineering** and **ML engineering**, so feel free to reach out
 
 <div align="center">
 
